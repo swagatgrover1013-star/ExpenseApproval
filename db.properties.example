@@ -1,0 +1,4 @@
+# Copy this file to db.properties and fill in your MySQL details.
+db.url=jdbc:mysql://localhost:3306/expense_db
+db.user=root
+db.password=YOUR_MYSQL_PASSWORD
